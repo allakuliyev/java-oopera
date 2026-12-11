@@ -8,7 +8,14 @@ public class Director extends Person {
 
     @Override
     public String toString() {
-        return "Имя: " + getName()
-                + ", Фамилия: " + getSurname();
+        return "Режиссер: " + getName() + " " + getSurname();
+    }
+
+    public int getNumberOfShows() {
+        return numberOfShows;
+    }
+
+    public void setNumberOfShows(int numberOfShows) {
+        this.numberOfShows = numberOfShows;
     }
 }

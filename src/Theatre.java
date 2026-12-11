@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 
 public class Theatre {
 
@@ -5,7 +6,7 @@ public class Theatre {
         System.out.println("Поехали!");
 
         Actor actor1 = new Actor("Элеонора", "Севенард", Gender.FEMALE, 176);
-        Actor actor2 = new Actor("Кретова", "Кристина", Gender.FEMALE, 170);
+        Actor actor2 = new Actor("Кристина", "Кретова", Gender.FEMALE, 170);
         Actor actor3 = new Actor("Анастасия", "Сташкевич", Gender.FEMALE, 175);
         Director director1 = new Director("Андрей", "Корнеев", Gender.MALE, 25);
         Director director2 = new Director("Максим", "Лебедев", Gender.MALE, 17);
@@ -46,6 +47,7 @@ public class Theatre {
 
         show.replaceActor(actor3, "Севенард");
         System.out.println("Произведена замена актера и ниже новый список актеров спектакля");
+        System.out.println("Актеры спектакля");
         show.printCast();
         System.out.println();
 
@@ -53,6 +55,7 @@ public class Theatre {
         System.out.println();
 
         opera.printLibrettoText();
+        System.out.println();
 
     }
 }
