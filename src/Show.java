@@ -51,7 +51,8 @@ public class Show {
     }
 
     // Добавить нового актёра в спектакль (с проверкой на наличие перед добавлением).
-    public void addNewActor(Actor newActor) {
+    public void addNewActor(String name, String surname, Gender gender, int height) {
+        Actor newActor = new Actor(name, surname, gender, height);
         if (cast.contains(newActor)) {
             System.out.println("Актер уже есть в списке!");
             return;

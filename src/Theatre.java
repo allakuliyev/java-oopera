@@ -13,8 +13,10 @@ public class Theatre {
 
 
         Show show = new Show("Тихий дом на Лесной",150, director1);
-        show.addNewActor(actor1);
-        show.addNewActor(actor2);
+        ArrayList<Actor> newCastShow = new ArrayList<>();
+        newCastShow.add(actor1);
+        newCastShow.add(actor2);
+        show.setCast(newCastShow);
 
         String librettoText1 = "Великая певица, готовящаяся к прощальному концерту, узнаёт, что её голос уходит. " +
                 "Накануне выступления она встречает юную ученицу, в которой видит себя " +
@@ -22,16 +24,21 @@ public class Theatre {
                 "последнюю сцену.";
         Opera opera = new Opera("Последняя ария", 170, director2, " Екатерина Мельникова",
                                 librettoText1, 4);
-        opera.addNewActor(actor2);
-        opera.addNewActor(actor3);
+        ArrayList<Actor> newCastOpera = new ArrayList<>();
+        newCastOpera.add(actor1);
+        newCastOpera.add(actor3);
+        opera.setCast(newCastOpera);
 
         String librettoText2 = "Девочка Аня попадает в зимний лес, где оживают снежинки, ледяные птицы и " +
                 "старый Страж Холода. Чтобы вернуться домой к Новому году, ей нужно согреть замёрзшее сердце " +
                 "Зимней королевы.";
         Ballet ballet = new Ballet("Зимняя сказка", 135, director2, "Сергей Беляков",
                                    librettoText2, "Антон Громов");
-        ballet.addNewActor(actor1);
-        ballet.addNewActor(actor3);
+
+        ArrayList<Actor> newCastBallet = new ArrayList<>();
+        newCastBallet.add(actor2);
+        newCastBallet.add(actor3);
+        ballet.setCast(newCastBallet);
 
         System.out.println("Актеры спектакля");
         show.printCast();
@@ -56,6 +63,9 @@ public class Theatre {
 
         opera.printLibrettoText();
         System.out.println();
+
+        show.addNewActor("Сергей", "Безруков", Gender.MALE, 172);  // Добавление нового актера
+        show.printCast();
 
     }
 }
